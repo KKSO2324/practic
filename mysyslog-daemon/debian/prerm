@@ -1,0 +1,12 @@
+#!/bin/sh
+set -e
+
+case "$1" in
+  remove|deconfigure)
+    systemctl stop mysyslog-daemon.service >/dev/null 2>&1 || true
+    systemctl disable mysyslog-daemon.service >/dev/null 2>&1 || true
+    systemctl daemon-reload || true
+    ;;
+esac
+
+exit 0

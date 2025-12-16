@@ -1,0 +1,2 @@
+include/mysyslog.h usr/include/
+libmysyslog.so usr/lib/

@@ -1,0 +1,3 @@
+mysyslog-daemon usr/sbin/
+systemd/mysyslog-daemon.service lib/systemd/system/
+etc/mysyslog/mysyslog.cfg etc/mysyslog/

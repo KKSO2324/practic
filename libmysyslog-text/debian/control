@@ -1,0 +1,13 @@
+Source: libmysyslog-text
+Section: libs
+Priority: optional
+Maintainer: Student <student@example.com>
+Standards-Version: 4.6.2
+Rules-Requires-Root: no
+Build-Depends: debhelper-compat (= 13), gcc, make
+
+Package: libmysyslog-text
+Architecture: any
+Depends: libmysyslog1 (>= 0.1-1), ${shlibs:Depends}, ${misc:Depends}
+Description: mysyslog text plugin
+ Text logging plugin for libmysyslog (dlopen).

@@ -1,0 +1,13 @@
+Source: mysyslog-daemon
+Section: utils
+Priority: optional
+Maintainer: Student <student@example.com>
+Standards-Version: 4.6.2
+Rules-Requires-Root: no
+Build-Depends: debhelper-compat (= 13), gcc, make, libmysyslog-dev
+
+Package: mysyslog-daemon
+Architecture: any
+Depends: libmysyslog1 (>= 0.1-1), libmysyslog-text | libmysyslog-json, systemd, ${shlibs:Depends}, ${misc:Depends}
+Description: mysyslog daemon
+ System daemon that periodically writes log records using libmysyslog plugins.

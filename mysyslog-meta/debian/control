@@ -1,0 +1,13 @@
+Source: mysyslog-meta
+Section: metapackages
+Priority: optional
+Maintainer: Student <student@example.com>
+Standards-Version: 4.6.2
+Rules-Requires-Root: no
+Build-Depends: debhelper-compat (= 13)
+
+Package: mysyslog-meta
+Architecture: all
+Depends: libmysyslog1 (>= 0.1-1), libmysyslog-text (>= 0.1-1), libmysyslog-json (>= 0.1-1), mysyslog-client (>= 0.1-1), mysyslog-daemon (>= 0.1-1), ${misc:Depends}
+Description: metapackage for mysyslog project
+ Installs all mysyslog packages (library, plugins, client, daemon).

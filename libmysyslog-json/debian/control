@@ -1,0 +1,13 @@
+Source: libmysyslog-json
+Section: libs
+Priority: optional
+Maintainer: Student <student@example.com>
+Standards-Version: 4.6.2
+Rules-Requires-Root: no
+Build-Depends: debhelper-compat (= 13), gcc, make, libjson-c-dev
+
+Package: libmysyslog-json
+Architecture: any
+Depends: libmysyslog1 (>= 0.1-1), ${shlibs:Depends}, ${misc:Depends}
+Description: mysyslog json plugin
+ JSON logging plugin for libmysyslog (dlopen), implemented using json-c.

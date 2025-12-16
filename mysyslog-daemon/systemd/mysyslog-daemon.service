@@ -1,0 +1,13 @@
+[Unit]
+Description=mysyslog daemon
+After=network.target
+
+[Service]
+Type=simple
+ExecStart=/usr/sbin/mysyslog-daemon
+Restart=on-failure
+RestartSec=2
+KillSignal=SIGTERM
+
+[Install]
+WantedBy=multi-user.target

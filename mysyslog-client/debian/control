@@ -1,0 +1,14 @@
+Source: mysyslog-client
+Section: utils
+Priority: optional
+Maintainer: Student <student@example.com>
+Standards-Version: 4.6.2
+Rules-Requires-Root: no
+Build-Depends: debhelper-compat (= 13), gcc, make, libmysyslog-dev
+
+Package: mysyslog-client
+Architecture: any
+Depends: libmysyslog1 (>= 0.1-1), ${shlibs:Depends}, ${misc:Depends}
+Recommends: libmysyslog-text, libmysyslog-json
+Description: mysyslog client application
+ Test client that logs a message using libmysyslog and plugins.
